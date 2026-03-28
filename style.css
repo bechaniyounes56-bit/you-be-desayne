@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    font-family: "Lato", sans-serif;
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+header {
+    background-color: rgb(6, 122, 255);
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 75px;
+align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    color: white;
+    font-size: 1.7em;
+    font-weight: 700;
+}
+.navigation a {
+    text-decoration: none;
+    color: white;
+    margin: 7px;
+    font-size: 1.2em;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+
+.navigation a:hover {
+   color: rgb(0, 195, 255);
+}
+
+
+section {
+    padding: 150px 85px;
+}
+.main {
+min-height: 100vh;
+width: 100%;
+display: flex;
+align-items: center;
+background: url(imges/téléchargement.jpg) no-repeat;
+background-size: cover;
+background-position: 5px center;
+background-attachment: fixed;
+}
+
+.main h2 {
+color: white;
+font-size: 2.5em;
+font-weight: 600;
+}
+.main h2 span {
+ display: inline-block;
+ margin-top: 8px;
+color: aqua;
+font-size: 1.5em;
+font-weight: 900;
+}
+.main h3 {
+    color: rgb(194, 91, 241);
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+.btn {
+ color: white;
+ background-color: rgb(0, 153, 255);
+ text-decoration: none;
+ font-size: 1.1em;
+ font-weight: 700;
+ display: inline-block;
+ padding: 0.9375em 1.1875em ;
+ border-radius: 15px;
+ transition: 0.6s;
+}
+.btn:hover {
+    background-color: rgb(0, 102, 255);
+    transform: scale(1.1);
+}
+
+.social-icons a {
+color: white;
+font-size: 1.1em;
+display: inline-block;
+margin-top: 10px;
+padding: 10px;
+}
+.social-icons a :hover {
+    color: rgb(0, 162, 255);
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    font-size: 2.7em;
+    font-weight: 900;
+    color: blue;
+    margin-top: -100px;
+}
+
+.title {
+display: flex;
+justify-content: center;
+color: aqua;
+font-size: 3.12em;
+font-weight: 800;
+}
+.content {
+ display: flex;
+ justify-content: center;
+ flex-direction: row;
+ flex-wrap: wrap;  
+}
+.cared {
+background-color: white;
+box-shadow: 0 5px 20px rgba(1,1,1,25%);
+width: 21.25em;
+border-radius: 15px;
+padding: 25px;
+margin: 10px;
+transition: 0.6s;
+}
+
+.cared:hover {
+background-color: aqua;
+transform: scale(1.1);
+}
+
+.cared a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.info {
+    text-align: center;
+
+}
+
+.info h3 {
+display: flex;
+justify-content: center;
+color: rgb(6, 122, 255);
+font-size: 2.2em;
+font-weight: 700;
+margin: 10px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    font-size: 3.24em;
+}
+
+.info p {
+    color: rgb(0, 0, 0);
+    font-size: 1.1em;
+    font-weight: 700;
+}
+
+.icond {
+    font-size: 21.2em;
+    color: aqua;
+
+}
+
+.card-progcts p {
+display: flex;
+justify-content: center;
+    font-size: 5em;
+    color: rgb(6, 122, 255);
+    font-weight: 900;
+}
+
+.progcts {
+background-image: url(imges/téléchargement.jpg);
+background-size: cover;
+background-position: 5px center;
+background-attachment: fixed;
+}
+.footer {
+   background-color: rgb(6, 122, 255);
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-title {
+    color: white;
+    padding: 20px;
+}
+
+.footer-title span {
+color: blue;
+font-weight: 800;
+
+}
